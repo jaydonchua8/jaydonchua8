@@ -18,10 +18,10 @@
 <a href="https://jaydonchua8.github.io">
   <img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" />
 </a>
-<a href="https://linkedin.com/in/YOUR-LINKEDIN-SLUG">
+<a href="https://linkedin.com/in/jaydon-chua">
   <img src="https://img.shields.io/badge/LinkedIn-6366F1?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" />
 </a>
-<a href="mailto:YOUR-NETID@illinois.edu">
+<a href="mailto:jaydonc2@illinois.edu">
   <img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" />
 </a>
 <a href="https://github.com/jaydonchua8">
@@ -395,10 +395,10 @@ open_to:
 
 <div align="center">
 
-<a href="mailto:YOUR-NETID@illinois.edu">
+<a href="mailto:jaydonc2@illinois.edu">
   <img src="https://img.shields.io/badge/Gmail-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" height="40" />
 </a>
-<a href="https://linkedin.com/in/YOUR-LINKEDIN-SLUG">
+<a href="https://linkedin.com/in/jaydon-chua">
   <img src="https://img.shields.io/badge/LinkedIn-6366F1?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" height="40" />
 </a>
 <a href="https://github.com/jaydonchua8">
